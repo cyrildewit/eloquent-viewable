@@ -54,7 +54,7 @@
         "phpstan/phpstan-deprecation-rules": "^2.0",
         "phpstan/phpstan-strict-rules": "^2.1",
         "phpunit/php-code-coverage": "^14.5",
-        "predis/predis": "^3.7",
+        "predis/predis": "^3.8",
         "rector/rector": "^2.8"
     },
     "suggest": {
