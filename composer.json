@@ -55,7 +55,7 @@
         "phpstan/phpstan-strict-rules": "^2.1",
         "phpunit/php-code-coverage": "^14.5",
         "predis/predis": "^3.7",
-        "rector/rector": "^2.8"
+        "rector/rector": "^2.9"
     },
     "suggest": {
         "fruitcake/laravel-debugbar": "Lists the views recorded and skipped in each request in a Debugbar tab (^4.4).",
