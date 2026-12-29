@@ -11,12 +11,12 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/starlight": "0.43.3",
-    "@fontsource-variable/geist": "5.3.1",
-    "@fontsource-variable/geist-mono": "5.3.1",
-    "astro": "7.5.1",
+    "@astrojs/starlight": "0.43.4",
+    "@fontsource-variable/geist": "6.0.0",
+    "@fontsource-variable/geist-mono": "6.0.0",
+    "astro": "7.5.3",
     "astro-mermaid": "2.2.2",
-    "mermaid": "12.4.1",
+    "mermaid": "13.0.0",
     "sharp": "0.35.6",
     "starlight-links-validator": "0.27.2"
   }
